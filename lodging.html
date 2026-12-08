@@ -1,1 +1,11 @@
-<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=./?stays=1"><a href="./?stays=1">前往半岛行程地图 · 前夜住宿</a>
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><title>大鹏半岛行程地图</title>
+<a href="https://ccleanwang.github.io/shenzhen-guides/dapeng/2026-12-12/">打开大鹏半岛行程地图</a>
+<script>
+const link = document.querySelector('a');
+const target = new URL(link.href);
+target.search = location.search;
+target.hash = location.hash;
+link.href = target.href;
+location.replace(target.href);
+</script></html>
